@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "463968476380",
+    "firebase_url": "https://shopping-91e1e-default-rtdb.firebaseio.com",
+    "project_id": "shopping-91e1e",
+    "storage_bucket": "shopping-91e1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463968476380:android:b9fb424e16f911d748e819",
+        "android_client_info": {
+          "package_name": "com.example.wifi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "463968476380-fu4qge26j4kavhbqbo58k7qnm43gfm8i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD81hfDbG0RoM3_caX3wh-4U_MMW0YPfKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "463968476380-fu4qge26j4kavhbqbo58k7qnm43gfm8i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "463968476380-pajgi1op71kbjjq921og11to6q8bbumv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wifi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "shopping-91e1e",
+          "appId": "1:463968476380:android:b9fb424e16f911d748e819",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "shopping-91e1e",
+          "configurations": {
+            "android": "1:463968476380:android:b9fb424e16f911d748e819",
+            "ios": "1:463968476380:ios:2113e2451ff7254b48e819",
+            "macos": "1:463968476380:ios:2113e2451ff7254b48e819",
+            "web": "1:463968476380:web:e209fc1f3f8a411548e819",
+            "windows": "1:463968476380:web:3c8a5ef07aef00c448e819"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
