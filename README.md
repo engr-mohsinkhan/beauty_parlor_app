@@ -1,4 +1,4 @@
-# wifi
+# Beauty_Parlor_App
 
 A new Flutter project.
 
